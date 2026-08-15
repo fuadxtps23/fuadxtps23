@@ -15,7 +15,4 @@ I'm a student from SMKN 1 Katapang and i was a programmer that wan't to learn mo
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=fuadxtps23&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
----
-[![](https://komarev.com/ghpvc/?username=fuadxtps23&icon=0&color=0)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
