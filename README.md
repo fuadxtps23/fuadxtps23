@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a student from SMKN 1 Katapang and i was a programmer that wan't to learn more about coding and making projects. <br>I comfortable with linux environment, my dailydrive currently is Debian forky/sid which i will switch to void linux later. <br>I also have experience with phone unlocking, rooting, and do some hardware modification. <br>I can do some DIY Electronic projects because i know some of IoT and Electricity.
+I'm a student from SMKN 1 Katapang and i was a programmer that wan't to learn more about coding and making projects. <br>I comfortable with linux environment, my dailydrive currently is Arch Linux. <br>I also have experience with phone unlocking, rooting, and do some hardware modification. <br>I can do some DIY Electronic projects because i know some of IoT and Electricity.
 
 
 ## 🌐 Socials:
